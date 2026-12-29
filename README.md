@@ -9,7 +9,7 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** AIML / First Year (Division F)
 - **Academic Year:** 2026-2027
-- **GitHub:**.https://github.com/princegaikwad729518-cmd/PPS-SELF-STUDY-
+- **GitHub:**.https://github.com/jharshal056-jpg/pps-self-learning
 
 ## 📁 Repository Structure
 
